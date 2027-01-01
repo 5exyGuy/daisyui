@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 5.8.4 (2027-01-01)
+
+### Bug Fixes
+
+* **avatar:** print the avatar-online and avatar-offline dots instead of dropping them with the page backgrounds ([#4883](https://github.com/saadeghi/daisyui/issues/4883)) ([61a2488](https://github.com/saadeghi/daisyui/commit/61a2488f4b885ca7eed66ef637e75a44315e0469))
+* **radial-progress:** print the progress ring instead of dropping it with the page backgrounds ([#4882](https://github.com/saadeghi/daisyui/issues/4882)) ([027c21c](https://github.com/saadeghi/daisyui/commit/027c21c4a2ab9232c41163ecb132ed65c84a0a6f))
+
 ## [5.8.3](https://github.com/saadeghi/daisyui/compare/v5.8.2...v5.8.3) (2026-11-26)
 
 ### Bug Fixes
