@@ -1,1 +1,0 @@
-import{i as e,s as t}from"../chunks/DgKegXV0.js";import"../chunks/xihTtKlq.js";import"../chunks/CUGEaSXc.js";import{t as n}from"../chunks/Dm7UNG5S.js";function r(r,i){let a=e(i,[`children`,`$$slots`,`$$events`,`$$legacy`]);n(r,t(()=>a))}export{r as component};
